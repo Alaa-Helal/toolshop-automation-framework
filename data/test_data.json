@@ -1,0 +1,24 @@
+{
+  "valid_user": {
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "search_terms": [
+    "Pliers",
+    "Hammer",
+    "Drill"
+  ],
+  "sort_options": {
+    "name_asc": "name,asc",
+    "name_desc": "name,desc",
+    "price_asc": "price,asc",
+    "price_desc": "price,desc"
+  },
+  "billing_address": {
+    "street": "123 Test Street",
+    "city": "Amsterdam",
+    "state": "Noord-Holland",
+    "country": "Netherlands",
+    "postal_code": "1012AB"
+  }
+}

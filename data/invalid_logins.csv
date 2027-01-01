@@ -1,0 +1,4 @@
+email,password,expected_keyword
+invalid@example.com,wrongpass,invalid
+customer@practicesoftwaretesting.com,wrongpass,invalid
+not-an-email,welcome01,email
